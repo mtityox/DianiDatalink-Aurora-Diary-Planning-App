@@ -1,0 +1,4 @@
+com.example.offlinediary.test.app-androidTest-0 C:\Users\mtityo\Documents\APPS\offline_diary\app\build\generated\res\resValues\androidTest\debug
+com.example.offlinediary.test.app-mergeDebugAndroidTestResources-1 C:\Users\mtityo\Documents\APPS\offline_diary\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.offlinediary.test.app-mergeDebugAndroidTestResources-2 C:\Users\mtityo\Documents\APPS\offline_diary\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.offlinediary.test.app-debugAndroidTest-3 C:\Users\mtityo\Documents\APPS\offline_diary\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
